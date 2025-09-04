@@ -8,8 +8,8 @@ const projects = [
         image: "/public/portfolio.png",
         tags: ["React", "Tailwind CSS"],
 
-        demoLink: "https://youtube.com/dQw4w9WgXcQ",
-        gitLink: "https://youtube.com/dQw4w9WgXcQ"
+        demoLink: "https://ahmed-zia-react-portfolio.vercel.app/",
+        gitLink: "https://github.com/NamedAhmed/Beautiful-React-Portfolio"
     }
 ]
 
@@ -103,7 +103,7 @@ export const ProjectsSection = () => {
           <a
             className="cosmic-button w-fit flex items-center mx-auto gap-2"
             target="_blank"
-            href="https://github.com/machadop1407"
+            href="https://github.com/NamedAhmed/"
           >
             Check My Github <ArrowRight size={16} />
           </a>
